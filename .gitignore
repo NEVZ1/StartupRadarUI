@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# PyInstaller / builds
+build/
+dist/
+*.spec.bak
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Output folders (optional)
+out/
